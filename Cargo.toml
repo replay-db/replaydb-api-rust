@@ -18,3 +18,5 @@ tonic-prost = "0.14"
 # protoc-Binary, weder lokal noch in CI.
 protox = "0.10"
 tonic-prost-build = "0.14"
+
+[workspace]
